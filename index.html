@@ -82,15 +82,4 @@ footer{text-align:center;padding:30px 20px 110px;color:var(--muted)}footer a{fon
 <p><a href="privacy.html">سياسة الخصوصية</a> · <a href="https://mihrab-taqwa.ar.uptodown.com/android">التطبيق على Uptodown</a></p>
 <p>نسأل الله أن ينفع به، ولا تنسونا من دعائكم 🤲</p></footer>
 <div class="sticky"><a href="https://github.com/abuassem/mihrab-taqwa-privacy/releases/download/v1.19.0/mihrab-taqwa-1.19.0-49-arm64.apk" download="mihrab-taqwa-1.19.0-49-arm64.apk" data-download>⬇ تحميل التطبيق مجانًا</a></div>
-<script>
-document.querySelectorAll('a[data-download]').forEach(function(a){
- a.addEventListener('click',function(e){
-  e.preventDefault();
-  var f=document.createElement('iframe');
-  f.style.display='none'; f.src=a.href;
-  document.body.appendChild(f);
-  setTimeout(function(){f.remove();},60000);
- });
-});
-</script>
 </body></html>
